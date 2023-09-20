@@ -8,16 +8,20 @@ Sam was unable to attend because of a prior engagement. Basim did not attend.
 Since Sam created the GitHub Repo, no one was able to be added during the meeting. However, Josh posted a Microsoft Teams conversation to collect the GitHub usernames/email addresses of the members to be added later.  
 Team roles were then created and assigned.  
 **Roles**  
+  
 **Project Leader:** Sam  
 **Configuration Management Engineer:** Jennifer  
 **Requirements Engineer:** Jawad  
 **Quality Assurance Engineer:** Mark  
 **Implementation Director:** TBD  
 **Design Director:** TBD  
+  
 Josh did not choose a role so that Basim could decide between the remaining roles. Each role was created so that all members could participate in all stages of the development process while getting a share of leadership responsibility.  
 Two vision statements were brainstormed for the project: "To make all students' lives easier" and "To evaluate complex arithmetic expressions."  
 Josh also created a Word Document to collect the profiles of each team member, including their availability and expertise. Profiles for Josh, Jennifer, and Mark were completed during the meeting.  
 Basic planning was discussed in regard to the completion of the Project Management Plan. While all parties will contribute to its completion, Josh and Sam will focus on completing the remaining sections of the plan. The Configuration Management Engineer will ensure that the plan is formatted uniformly and will add it to the GitHub repo.  
+  
+  
   
   
   
