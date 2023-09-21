@@ -5,6 +5,7 @@
 * Purpose: Establish Team Roles, Add all members to GitHub Page, Work on Management Plan  
   
 Sam was unable to attend because of a prior engagement. Basim did not attend.  
+Jennifer and Jawad could not meet in person, so the meeting took place on Microsoft Teams.  
 Since Sam created the GitHub Repo, no one was able to be added during the meeting. However, Josh posted a Microsoft Teams conversation to collect the GitHub usernames/email addresses of the members to be added later.  
 Team roles were then created and assigned.  
 **Roles**  
