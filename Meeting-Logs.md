@@ -24,10 +24,16 @@ Josh also created a Word Document to collect the profiles of each team member, i
 Basic planning was discussed in regard to the completion of the Project Management Plan. While all parties will contribute to its completion, Josh and Sam will focus on completing the remaining sections of the plan. The Configuration Management Engineer will ensure that the plan is formatted uniformly and will add it to the GitHub repo.  
   
   
-  
-  
-  
 **Meeting 09/27/2023**  
+* Time: 09/27/23 at 6:00 PM (CT)  
+* Place: Virtual (Via Microsoft Teams)  
+* Attendance: Josh, Jennifer, Mark, Basim 
+* Purpose: Work on extra credit question, decide next steps.  
 
+We decided as a team to postpone working on the software requirements specification since the requirements engineer was unable to attend.  Instead, we collaborated on the extra credit question.  
+
+Sam and Josh are going to look through the requirements documents (section 1 and 2) and get started on the basics, but are going to wait until our next meeting where everyone is in attendance to make significant updates.  
+
+**Meeting 10/04/2023**
 
 
