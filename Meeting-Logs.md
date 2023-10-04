@@ -37,8 +37,8 @@ Sam and Josh are going to look through the requirements documents (section 1 and
 **Meeting 10/04/2023**
 * Time: 10/04/23 at 6:00 PM (CT)  
 * Place: Virtual (Via Microsoft Teams) and in-person  
-* Attendance: Josh, Jennifer, Mark, Sam
+* Attendance: Josh, Jennifer, Mark, Sam, Jawad
 * Purpose: Work on requirements document, specifically section 3. 
 
-We decided to focus on functional requirements, which are outlined in the project description.   
+We decided to focus on functional requirements, which are outlined in the project description. Specifically, this project should contain +, -, *, /, %, and ^, with ** being added as possible desired functionality.  For now, our project is going to use integers only, but changing the functionality to support doubles is a possibility in the future.    
 
