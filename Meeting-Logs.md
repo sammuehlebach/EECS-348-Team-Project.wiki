@@ -35,5 +35,10 @@ We decided as a team to postpone working on the software requirements specificat
 Sam and Josh are going to look through the requirements documents (section 1 and 2) and get started on the basics, but are going to wait until our next meeting where everyone is in attendance to make significant updates.  
 
 **Meeting 10/04/2023**
+* Time: 10/04/23 at 6:00 PM (CT)  
+* Place: Virtual (Via Microsoft Teams) and in-person  
+* Attendance: Josh, Jennifer, Mark, Sam
+* Purpose: Work on requirements document, specifically section 3. 
 
+We decided to focus on functional requirements, which are outlined in the project description.   
 
