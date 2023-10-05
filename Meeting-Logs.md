@@ -40,7 +40,15 @@ Sam and Josh are going to look through the requirements documents (section 1 and
 * Attendance: Josh, Jennifer, Mark, Sam, Jawad
 * Purpose: Work on requirements document, specifically section 3. 
 
-We decided to focus on functional requirements, which are outlined in the project description. Specifically, this project should contain +, -, *, /, %, and ^, with ** being added as possible desired functionality.  For now, our project is going to use integers only, but changing the functionality to support doubles is a possibility in the future.  We need to include order of operations as well as handling of parentheses.  Brackets, as a desired functionality.  Error handling, 0 division, unmatched parentheses, invalid characters or numbers, invalid expressions.  Operators without operands, extraneous parentheses would be included in error handling, but unmatched parentheses would be ignored.  We might include functionality for (a + b)^exp. Factorial, fractional exponents.  User-defined variables.  Sin and Cos functions.  We decided on a command-line interface for input.    
+We decided to focus on functional requirements, which are outlined in the project description. Specifically, this project should contain +, -, *, /, %, and ^, with ** being added as possible desired functionality.  For now, our project is going to use integers only, but changing the functionality to support doubles is a possibility in the future.  We need to include order of operations as well as handling of parentheses.  Support for expressions contained in brackets is a desired functionality.  Error handling for 0 division, extraneous parentheses, invalid characters or numbers, and invalid expressions will be included.  Unmatched parentheses would be ignored.  For other possible functionality we could include, we listed: expressions in the (a + b)^exp format, factorial expressions, fractional exponents,  user-defined variables,  and sin and cos functions.  We decided on a command-line interface for input.    
 
-We also worked on the use case diagram, those team members who attended the meeting in-person drew the diagram on whiteboard.  We decided to a generalized use-case for error handling, with a specific use case for each error.  We drew the diagram with the same setup with a generalized case for input, and a specific case for each operator.    
+We also worked on the use case diagram. Those team members who attended the meeting in-person drew the diagram on whiteboard.  We decided to use a generalized use-case for error handling, with a specific use case for each error. We also used a generalized case for input, and a specific case for each operator.    
+
+We also discussed constraints and non-functional requirements.  For constraints, we will be developing this program in C++, per the project description, using common c++ data structures, such as the stack.  
+
+For non-functional requirements, this product should be compatible with all mainstream operating systems.  
+
+Our deliverables for the meeting next week include completion of the Functionality section of the requirements document, and addition of the use-case diagram.    
+
+
 
